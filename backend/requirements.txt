@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-anthropic
+langchain-community
+pydantic
+python-dotenv
+pymupdf
+python-docx
+sentence-transformers
+python-pptx
